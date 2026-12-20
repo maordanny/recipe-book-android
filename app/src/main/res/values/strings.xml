@@ -1,0 +1,12 @@
+<resources>
+<string name="label_0">המטבח שלי</string>
+<string name="label_1">המתכונים שאוהבים, במקום אחד</string>
+<string name="label_2">חיפוש לפי שם או מצרך</string>
+<string name="label_3">רק המועדפים שלי</string>
+<string name="label_4">+ מתכון</string>
+<string name="label_5">מה יש בבית?</string>
+<string name="label_6">חיפוש ברשת</string>
+<string name="label_7">חשבון וגיבוי</string>
+<string name="recipe_count">%1$d מתכונים</string>
+<string name="recipe_count_pantry">%1$d מתכונים • ממוינים לפי התאמה למצרכים</string>
+</resources>

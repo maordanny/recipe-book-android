@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:layoutDirection="rtl" android:padding="20dp">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_0" android:textSize="30sp" android:textStyle="bold" android:textColor="#174D43"/>
+ <TextView android:id="@+id/subtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_1" android:textSize="15sp" android:paddingBottom="12dp"/>
+ <EditText android:id="@+id/search" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/label_2" android:singleLine="true" android:inputType="text" android:importantForAutofill="no"/>
+ <Spinner android:id="@+id/category" android:layout_width="match_parent" android:layout_height="48dp"/>
+ <CheckBox android:id="@+id/favorites" android:layout_width="match_parent" android:layout_height="48dp" android:text="@string/label_3"/>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"><Button android:id="@+id/add" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/label_4"/><Button android:id="@+id/pantry" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/label_5"/></LinearLayout>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"><Button android:id="@+id/web" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/label_6"/><Button android:id="@+id/cloud" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/label_7"/></LinearLayout>
+ <TextView android:id="@+id/count" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp"/>
+ <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"><LinearLayout android:id="@+id/list" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"/></ScrollView>
+</LinearLayout>
